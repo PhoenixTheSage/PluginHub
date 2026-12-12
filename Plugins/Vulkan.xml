@@ -6,13 +6,11 @@
     <RepoId>PhoenixTheSage/SE-Vulkan</RepoId>
     <FriendlyName>Vulkan</FriendlyName>
     <Author>PhoenixTheSage</Author>
-    <Tooltip>Native Vulkan 1.4 rendering for Space Engineers 1. Restart required to change renderer.</Tooltip>
+    <Tooltip>Experimental native Vulkan 1.4 renderer. Restart required to switch.</Tooltip>
     <Description>
-Experimental native Vulkan 1.4 renderer. Select DX11 or Vulkan in Display and restart.
+Experimental native Vulkan 1.4 renderer for Space Engineers.
 
-The Pulsar status panel reports startup recovery, hooks, device and feature support, frame evidence and remaining visual systems.
-
-A separate Vulkan-compatible Pulsar profile is required; DX11 graphics plugins cause recovery to DX11. First playable Creative-scene acceptance and full visual parity are tracked separately.
+Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only support DX11 switch the game back to DX11; the Pulsar status panel names them.
     </Description>
 
     <SourceDirectories>
