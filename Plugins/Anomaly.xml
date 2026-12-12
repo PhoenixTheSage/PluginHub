@@ -19,6 +19,9 @@ Does nothing on its own. API that provides a common layer for shaders and advanc
 
     <Hidden>false</Hidden>
 
-    <Commit>c915277100c4fa11c135488498a56cd46ff430e4</Commit>
+    <Platforms>Windows,Linux</Platforms>
+
+    <!-- Anomaly 1.19.0 -->
+    <Commit>b2c5c38a2f0c6ffa5161492147e3be302e718b6c</Commit>
 
 </PluginData>
